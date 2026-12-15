@@ -12,6 +12,8 @@ My Coding Lab은 파이썬 문법을 단계별로 배우고 백준 문제로 연
 
 ## Windows
 
+현재 개발 폴더에 실행본이 있으면 `release/build/win-unpacked/My Coding Lab.exe`를 바로 실행해도 됩니다. exe만 옮기지 말고 `win-unpacked` 폴더 전체를 유지하세요. 현재 소스를 반영한 실행본을 새로 만들려면 저장소 루트에서 `npm.cmd run package:win`을 실행합니다(Node 24·npm 11 필요). 설치 파일은 `release/build/`에 생성됩니다.
+
 1. **Python 설치**: [python.org](https://www.python.org/downloads/)에서 Python을 받아 설치합니다. 설치 첫 화면 아래의 **Add python.exe to PATH**를 꼭 체크하세요.
 2. **앱 받기**: [Releases](https://github.com/ta6197-sys/my-coding-lab/releases/latest)에서 `My-Coding-Lab-Setup-<버전>-x64.exe`를 받습니다.
 3. **설치**: 받은 파일을 실행합니다. 서명되지 않은 개인 프로젝트라 "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누르세요.
@@ -21,7 +23,7 @@ My Coding Lab은 파이썬 문법을 단계별로 배우고 백준 문제로 연
 ## Mac (Apple 실리콘: M1 이후)
 
 1. **Python 설치**: [python.org](https://www.python.org/downloads/)에서 macOS용 설치 파일을 받아 설치합니다.
-2. **앱 받기**: [Releases](https://github.com/ta6197-sys/my-coding-lab/releases/latest)에서 `My-Coding-Lab-<버전>-arm64.dmg`를 받습니다.
+2. **앱 받기**: [Mac 1.21.0 배포](https://github.com/ta6197-sys/my-coding-lab/releases/tag/v1.21.0)에서 `My-Coding-Lab-1.21.0-arm64.dmg`를 받습니다. Windows 1.22.0의 새 코스·복습 기능은 Mac용 새 버전이 나올 때 제공됩니다.
 3. **설치**: DMG를 열고 **My Coding Lab**을 **응용 프로그램** 폴더로 끌어 옮깁니다.
 4. **처음 열기**: Apple 인증서로 서명하지 않은 앱이라 처음에는 열리지 않습니다.
    - "확인할 수 없다"는 창이 뜨면 **완료**를 누르고 **시스템 설정 → 개인정보 보호 및 보안**으로 가서 아래쪽의 **그래도 열기**를 누릅니다.
